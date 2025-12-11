@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fox Apology — Cute Cards</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-pink-soft d-flex align-items-center justify-content-center min-vh-100">
+  <div class="container app-wrap p-3" id="app">
+    <div class="position-relative">
+      <div id="fox" class="fox" title="Drag me">
+        <!-- Inline cute SVG fox -->
+        <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffb3d6"/><stop offset="1" stop-color="#ff8fb0"/></linearGradient></defs>
+          <g>
+            <circle cx="128" cy="96" r="64" fill="url(#g)"></circle>
+            <path d="M70 110c-22 30-30 56-24 76 8 28 54 48 82 12 28 36 74 16 82-12 6-20-2-46-24-76-18 12-46 18-60 18s-42-6-60-18z" fill="#ffdfeb"></path>
+            <circle cx="108" cy="82" r="10" fill="#0d0314"></circle>
+            <circle cx="148" cy="82" r="10" fill="#0d0314"></circle>
+            <path d="M128 102c16 10 22 8 34 6" stroke="#0d0314" stroke-width="4" stroke-linecap="round" fill="none"></path>
+          </g>
+        </svg>
+      </div>
+
+      <div id="card-stack" class="card-stack">
+        <!-- Cards will be injected here -->
+      </div>
+    </div>
+
+    <div class="controls d-flex justify-content-center mt-3">
+      <div class="d-flex" style="gap:8px; max-width:540px; width:100%">
+        <input id="apologyInput" class="form-control apology-input" placeholder='Type "I am sorry"' aria-label='Type "I am sorry"' style="min-width:0;" />
+        <button id="sorryBtn" class="btn sorry-btn btn-lg">click me if you are sorry</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- reasons must be loaded before script.js so they are available on load -->
+  <script src="reasons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
