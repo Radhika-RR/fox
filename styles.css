@@ -34,16 +34,6 @@ body.bg-pink-soft{
   animation: fadeUp .8s ease;
 }
 
-/* Title */
-.app-title{
-  text-align:center;
-  font-weight:700;
-  font-size:26px;
-  color:var(--pink-dark);
-  margin-bottom:22px;
-  letter-spacing:.5px;
-}
-
 /* Content Area */
 .content-area{
   padding-top:20px;
@@ -77,9 +67,8 @@ body.bg-pink-soft{
 /* 💌 Card */
 .card-reason{
   border-radius:22px;
-  padding:26px 28px;
-  background:
-    linear-gradient(180deg,#ffffff,#fff3fa);
+  padding:30px 28px;
+  background:linear-gradient(180deg,#ffffff,#fff3fa);
   box-shadow:var(--shadow-card);
   border:none;
 }
@@ -95,20 +84,11 @@ body.bg-pink-soft{
   100%{ transform:scale(1) translateY(0); }
 }
 
-/* Card Title */
-.title{
-  text-align:center;
-  font-weight:700;
-  font-size:20px;
-  color:var(--pink-main);
-  margin-bottom:14px;
-}
-
-/* Card Text */
+/* 💬 Card Text */
 .reason-text{
-  font-size:16.2px;
+  font-size:16.5px;
   color:var(--text-main);
-  line-height:1.6;
+  line-height:1.65;
   white-space:pre-wrap;
   text-align:center;
 }
@@ -142,9 +122,7 @@ body.bg-pink-soft{
 
 /* Responsive */
 @media(max-width:520px){
-  .app-wrap{
-    padding:26px 20px 30px;
-  }
+  .app-wrap{ padding:26px 20px 30px; }
   .fox{
     width:68px;
     height:68px;
