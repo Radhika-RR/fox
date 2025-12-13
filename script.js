@@ -36,25 +36,8 @@
   }
 
   btn.addEventListener('click', function(){
-    // require the user to type the apology phrase before advancing
-    const val = (input && input.value || '').trim().toLowerCase();
-    const valid = val === 'i am sorry' || val === "i'm sorry";
-    if(!valid){
-      if(input){
-        input.setAttribute('aria-invalid', 'true');
-        input.style.borderColor = '#dc3545';
-        input.style.boxShadow = '0 0 0 .2rem rgba(220,53,69,.15)';
-        // quick visual feedback, then clear styling
-        setTimeout(function(){
-          if(input){ input.removeAttribute('aria-invalid'); input.style.borderColor = ''; input.style.boxShadow = ''; }
-        }, 700);
-      }
-      return;
-    }
-
-    // disable button until next animation completes to prevent double clicks
+    // Advance to next reason on every click (input is optional)
     btn.disabled = true;
-    // animate out current card (scale down)
     const current = stack.querySelector('.card-reason');
     if(current){
       current.style.transform = 'scale(.96) translateY(8px)';
